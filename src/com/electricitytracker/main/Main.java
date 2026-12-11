@@ -1,4 +1,3 @@
-
 package com.electricitytracker.main;
 
 import com.electricitytracker.model.Resident;
@@ -7,7 +6,7 @@ import com.electricitytracker.service.UsageService;
 import java.util.Scanner;
 
 public class Main {
-
+	
 	public static void main(String[] args) {
 
 		Scanner sc = new Scanner(System.in);
